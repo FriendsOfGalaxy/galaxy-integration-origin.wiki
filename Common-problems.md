@@ -8,4 +8,4 @@
     - report an issue within Galaxy by clicking cogwheel menu -> Report issue
     - write the game title and its **id** you have seen in plugin logs
     - fix is usually shipped within a few weeks
-- if you cannot find game title in `onwed_games` list or `owned_games":` text at all, please create an issue in this repository
+- if you cannot find game title in `owned_games` list or `owned_games":` text at all, please create an issue in this repository
