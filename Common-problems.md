@@ -3,9 +3,9 @@
 - wait a minute or two
 - check if plugin reports those games to Galaxy
     - open the newest log file ([check how](https://github.com/FriendsOfGalaxy/galaxy-integration-origin/wiki/Log-files))
-    - search for game name; it should be in `owned_games` list
+    - search for game name; it should be in `owned_games` list (search for `"owned_games":` string)
 - if plugin properly send the game, most probably it is spammed in galaxyDb, so Galaxy ignores it
     - report an issue within Galaxy by clicking cogwheel menu -> Report issue
     - write the game title and its **id** you have seen in plugin logs
     - fix is usually shipped within a few weeks
-- if you cannot find game title or `owned_games` text at all, please create an issue in this repository
+- if you cannot find game title or `owned_games":` text at all, please create an issue in this repository
